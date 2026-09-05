@@ -164,6 +164,6 @@ oUF:SetActiveStyle(styleName)
 
 for index = 1, 5 do
 	local boss = oUF:Spawn('boss' .. index)
-	boss:SetPoint('TOP', Minimap, 'BOTTOMLEFT', 0, -(100 + (62 * (index - 1))))
+	boss:SetPoint('TOP', Minimap, 'BOTTOMLEFT', -100, -(100 + (62 * (index - 1))))
 	addon:PixelPerfect(boss)
 end
